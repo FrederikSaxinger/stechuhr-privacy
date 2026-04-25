@@ -18,7 +18,7 @@ title: Datenschutzerklärung
 ## Verantwortlich für die Datenverarbeitung
 
 Frederik Saxinger
-E-Mail: <!-- TODO: hier deine Kontakt-E-Mail eintragen -->
+E-Mail: [frederik.saxinger@yahoo.de](mailto:frederik.saxinger@yahoo.de)
 
 ## Welche Daten werden verarbeitet?
 
@@ -82,4 +82,4 @@ Diese Erklärung kann in zukünftigen App-Versionen angepasst werden. Die jeweil
 ## Kontakt
 
 Bei Fragen zur Datenverarbeitung erreichst du mich unter:
-<!-- TODO: hier deine Kontakt-E-Mail eintragen -->
+[frederik.saxinger@yahoo.de](mailto:frederik.saxinger@yahoo.de)
